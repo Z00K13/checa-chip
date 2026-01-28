@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Prueba",
+      "status": "activo",
+      "createdAt": "2026-01-28T17:57:58.450Z"
+    }
+  ],
+  "distances": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "eventName": "Prueba",
+      "name": "5k",
+      "createdAt": "2026-01-28T17:58:23.057Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "distanceId": 4,
+      "name": "General",
+      "minAge": 28,
+      "maxAge": 38,
+      "gender": "Masculino",
+      "ageReferenceDate": "2025-12-26"
+    },
+    {
+      "id": 2,
+      "distanceId": 5,
+      "name": "Femenil 25-35",
+      "minAge": 23,
+      "maxAge": 33,
+      "gender": "Femenino",
+      "ageReferenceDate": "2025-12-26"
+    },
+    {
+      "id": 3,
+      "distanceId": 1,
+      "name": "GENERAL",
+      "minAge": 0,
+      "maxAge": 99,
+      "gender": "Mixto",
+      "ageReferenceDate": "2026-02-01"
+    },
+    {
+      "id": 4,
+      "distanceId": 1,
+      "name": "GENERAL",
+      "minAge": 1,
+      "maxAge": 99,
+      "gender": "Mixto",
+      "ageReferenceDate": "2026-01-31"
+    }
+  ],
+  "activeEventId": 1
+}

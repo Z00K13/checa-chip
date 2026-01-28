@@ -1,0 +1,133 @@
+{
+  "stations": [
+    [
+      "station_15",
+      {
+        "id": "station_15",
+        "name": "Estación 15",
+        "socketId": "Ub_UPMiNARCRpFx8AAAB",
+        "connectedAt": "2026-01-23T22:59:37.891Z",
+        "lastActivity": "2026-01-23T22:59:55.908Z",
+        "verifiedChips": 0,
+        "clientInfo": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "ip": "127.0.0.1"
+        },
+        "readerConnected": false,
+        "readerPort": null
+      }
+    ],
+    [
+      "station_16",
+      {
+        "id": "station_16",
+        "name": "Estación 16",
+        "socketId": "HHCbw33NRrVddkWTAAAD",
+        "connectedAt": "2026-01-23T22:59:39.377Z",
+        "lastActivity": "2026-01-23T22:59:45.171Z",
+        "verifiedChips": 0,
+        "clientInfo": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "ip": "192.168.100.57"
+        },
+        "readerConnected": false,
+        "readerPort": null
+      }
+    ],
+    [
+      "station_17",
+      {
+        "id": "station_17",
+        "name": "Estación 17",
+        "socketId": "zAJ82eKLWOY_ngnhAAAF",
+        "connectedAt": "2026-01-23T22:59:40.366Z",
+        "lastActivity": "2026-01-23T22:59:40.366Z",
+        "verifiedChips": 0,
+        "clientInfo": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "ip": "192.168.100.6"
+        },
+        "readerConnected": false,
+        "readerPort": null
+      }
+    ],
+    [
+      "station_18",
+      {
+        "id": "station_18",
+        "name": "Estación 18",
+        "socketId": "d59aiuuzKcCHQItaAAAH",
+        "connectedAt": "2026-01-23T22:59:45.332Z",
+        "lastActivity": "2026-01-23T22:59:45.332Z",
+        "verifiedChips": 0,
+        "clientInfo": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "ip": "192.168.100.57"
+        },
+        "readerConnected": false,
+        "readerPort": null
+      }
+    ],
+    [
+      "station_19",
+      {
+        "id": "station_19",
+        "name": "Estación 19",
+        "socketId": "lrjJXAS0JApF7GppAAAJ",
+        "connectedAt": "2026-01-23T22:59:56.035Z",
+        "lastActivity": "2026-01-23T23:03:37.047Z",
+        "verifiedChips": 0,
+        "clientInfo": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "ip": "127.0.0.1"
+        },
+        "readerConnected": false,
+        "readerPort": null
+      }
+    ],
+    [
+      "station_20",
+      {
+        "id": "station_20",
+        "name": "Estación 20",
+        "socketId": "Nis27P_DxTqh8ARuAAAL",
+        "connectedAt": "2026-01-23T23:03:37.249Z",
+        "lastActivity": "2026-01-23T23:03:37.249Z",
+        "verifiedChips": 0,
+        "clientInfo": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "ip": "127.0.0.1"
+        },
+        "readerConnected": false,
+        "readerPort": null
+      }
+    ]
+  ],
+  "verifications": [
+    [
+      "station_15",
+      []
+    ],
+    [
+      "station_16",
+      []
+    ],
+    [
+      "station_17",
+      []
+    ],
+    [
+      "station_18",
+      []
+    ],
+    [
+      "station_19",
+      []
+    ],
+    [
+      "station_20",
+      []
+    ]
+  ],
+  "counter": 21
+}
